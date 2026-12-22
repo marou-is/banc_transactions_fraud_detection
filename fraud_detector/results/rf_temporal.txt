@@ -1,0 +1,30 @@
+SPARK_MAJOR_VERSION is set to 2, using Spark2
+TRAIN:
++-----+-------+
+|label|  count|
++-----+-------+
+|  0.0|2720246|
+|  1.0|   6613|
++-----+-------+
+
+TEST:
++-----+-----+
+|label|count|
++-----+-----+
+|  0.0|41950|
+|  1.0| 1600|
++-----+-----+
+
+RF mode=temporal noerr=False
+TP=1600 FP=1 FN=0 TN=41949
+Precision=0.9994  Recall=1.0000  F1=0.9997  PR-AUC=0.9999
+errOrig          0.2319
+newbalanceDest   0.2024
+newbalanceOrig   0.1896
+oldbalanceOrg    0.1257
+amount           0.0658
+errDest          0.0529
+oldbalanceDest   0.0343
+type_dummy       0.0335
+ratio_avg        0.0219
+step             0.0121
